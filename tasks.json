@@ -1,0 +1,26 @@
+[
+  {
+    "text": "Doing Exercise",
+    "completed": false,
+    "priority": "High",
+    "created": "2025-11-06T12:34:38.488018"
+  },
+  {
+    "text": "Making Coffee",
+    "completed": false,
+    "priority": "Medium",
+    "created": "2025-11-06T12:34:44.560305"
+  },
+  {
+    "text": "running",
+    "completed": false,
+    "priority": "High",
+    "created": "2025-11-26T19:13:57.909033"
+  },
+  {
+    "text": "running",
+    "completed": true,
+    "priority": "High",
+    "created": "2025-11-26T19:55:49.891734"
+  }
+]
